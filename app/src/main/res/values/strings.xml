@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Drive Locator</string>
+    <string name="car_name">Polestar 2</string>
+    <string name="latitude">"12.9629"</string>
+    <string name="longitude">"77.5775"</string>
+    <string name="history">history</string>
+    <string name="location">location</string>
+
+</resources>
